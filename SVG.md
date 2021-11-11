@@ -1,5 +1,3 @@
-## SVG:
-
 SVG's schrijf je met behulp van XML (Extensible Markup Language). Je begint de SVG door simpelweg een element toe te voegen aan je HTML genaamd `<svg></svg>`. Dit element geef je een _version_ en een _xmlns_ attribute mee. Vervolgens kan je binnen dit element aangeven wat voor vormen je wilt creëren. Zo heb je het element `<rect />` die een rechthoekige vorm teruggeeft. Deze vorm kan je zowel een _height_ als een _width_ meegeven die de grootte van de vorm bepaalt. Mocht je de vorm ronde hoeken willen geven kan je deze met _rx_ en _ry_ een waarde meegeven hoe rond je ze wilt maken. Er bestaat ook een `<circle />` element die zoals je zou verwachten een cirkel weergeeft. Voor dit element kan je met _cx_ en _cy_ bepalen waar je het figuur wilt weergeven. De grootte van de cirkel kan je bepalen door de radius (_r_) mee te geven aan het element.
 
 ```html
