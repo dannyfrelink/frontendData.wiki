@@ -168,3 +168,35 @@ function addContinentChangeListener(countryMap) {
 ```
 
 Het enige probleem nu nog is dat er telkens bij het klikken op een filter een nieuwe grafiek tevoorschijn komt, maar de oude niet verdwijnt. Dit ga ik proberen zelf op te lossen, maar als het niet lukt, kan ik morgen weer om hulp vragen. Ook ga ik mijn functies verdelen in aparte JS bestanden, zodat ik niet één lang JS bestand heb met al mijn code hierin.
+
+## Vrijdag 12-11
+
+Deze dag begin ik helaas nog steeds met hetzelfde probleem als ik gister mee ben geëindigd. Ik heb gister nog een tijdje er naar gekeken, maar ik kon niet vinden waar het probleem lag. Vandaag was dus de bedoeling om dit probleem op te gaan lossen. Ik ben hiervoor de hele ochtend dingen gaan proberen, maar niks leek te werken. Ik had gehoopt om redelijk aan het begin van de dag om hulp te kunnen vragen aan een docent, maar alleen Suwi was op school en die moest ook anderen helpen. Ergens in de middag heeft Suwi even tijd en besluit ik hem om hulp te vragen. 
+
+Ook Suwi lukt het maar niet om te vinden waar het probleem precies ligt, maar vooral niet hoe je het zou kunnen oplossen. Hij probeert verschillende dingen, maar om één of andere reden werkt de volgorde waarop mijn code wordt uitgevoerd, niet zoals wij dat verwachten. Hij vindt uiteindelijk een manier die wel zou werken, maar niet de mooiste oplossing ervoor is. We besluiten deze oplossing gewoon te accepteren, aangezien het beter is om iets te vinden wat in ieder geval werkt, dan helemaal niks te vinden. In deze oplossing verwijderen wij handmatig de oude X en Y as wanneer er op één van de filter knoppen wordt geklikt.
+
+```js
+function removeOldAxis() {
+    const elX = document.getElementsByClassName('x axis')[0];
+    elX.remove();
+    const elY = document.getElementsByClassName('y axis')[0];
+    elY.remove();
+}
+
+function filterChangeChart(countryMap) {
+    d3.selectAll('#filter')
+        .on('change', function () {
+            // Check if the radio buttons is checked
+            const checked = d3.select(this).property('checked');
+            if (checked === true) {
+                removeOldAxis();
+                const filterValue = d3.select(this).node().value;
+                const continent = countryMap[filterValue];
+                const scales = defineScales(continent);
+                updateChart(countryMap[filterValue], scales);
+            }
+        });
+}
+```
+
+Doordat ik hier zoveel tijd aan besteed, blijft er weinig tijd over om mijn JS bestand op te splitsen in aparte bestanden. Ik besluit in ieder geval een simpel begin te maken door de inhoud op te splitsen in verschillende bestanden. Dit werkt echter nog niet, aangezien ik het op een _HTTP-Server_ moet gaan hosten om met _import_ te kunnen werken. Hier ga ik volgende week verder naar kijken.
