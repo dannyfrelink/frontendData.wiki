@@ -6,4 +6,5 @@
 
 ## Errors oplossen
 
+* https://stackoverflow.com/questions/48910876/error-eacces-permission-denied-access-usr-local-lib-node-modules
 * https://www.youtube.com/watch?v=DC0zheEWwvY
