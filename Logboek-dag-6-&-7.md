@@ -99,3 +99,14 @@ const rect = g.selectAll('rect')
     .on('mouseleave', mouseleave);
 ```
 
+Tot slot ben ik vandaag nog even gaan kijken naar het toevoegen van een transition op mijn bar chart. Hiervoor merk ik dat de transitie telkens van linksboven naar rechtsonder beweegt, terwijl ik er juist voor wil zorgen dat het van links naar rechts beweegt. Ik begin wat te puzzelen en al snel besef ik me dat ik de transitie op de vorming van zowel de X als de Y attribute van mijn rect toevoeg. Ik pas dit aan naar alleen die op de X as en kies een leuke transition uit en mijn transition is compleet.
+
+```js
+rect
+    .attr('height', yScale.bandwidth())
+    .attr('y', (d) => yScale(d.currency))
+    .transition()
+    .attr('width', (d) => xScale(d.value))
+    .duration(2000)
+    .ease(d3.easeBackOut.overshoot(1.7));
+```
