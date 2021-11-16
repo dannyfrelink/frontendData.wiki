@@ -16,7 +16,11 @@ De enige errors waar ik nu nog mee overblijf is dat sommige variabelen nog niet 
 
 ## Dinsdag 16-11
 
-Ik ga vandaag verder werken aan de kleine dingetjes. Ik begin met het opschonen van mijn code door kleine onnodige stukjes weg te halen en functies op dezelfde manier te schrijven. Ook verander ik wat kleine dingetjes in de styling om mijn gehele document er iets mooier uit te laten zien. Vervolgens ging ik verder met een moeilijkere taak, namelijk het proberen weg te filteren van kleine bars. Doordat de valuta's flink uit elkaar lopen, zijn sommige bars zo klein dat ik vind dat ze weinig toevoegen aan de grafiek. Ik heb geprobeerd om te kijken wanneer de waarde van mijn `<rect>` groter is dan 1 en deze dan alleen te laten zien (zie hieronder).
+Ik ga vandaag verder werken aan de kleine dingetjes. Ik begin met het opschonen van mijn code door kleine onnodige stukjes weg te halen en functies op dezelfde manier te schrijven. Ook verander ik wat kleine dingetjes in de styling om mijn gehele document er iets mooier uit te laten zien. Vervolgens ging ik verder met een moeilijkere taak, namelijk het proberen weg te filteren van kleine bars. Doordat de valuta's flink uit elkaar lopen, zijn sommige bars zo klein dat ik vind dat ze weinig toevoegen aan de grafiek (zie afbeelding).
+
+![Grote en kleine bars](https://github.com/dannyfrelink/frontendData/blob/main/images/groot-verschil-rects.png)
+
+Ik heb geprobeerd om te kijken wanneer de waarde van mijn `<rect>` groter is dan 1 en deze dan alleen te laten zien (zie hieronder).
 
 ```js
 const filteredRect = rectEnter._groups.map(rect => {
