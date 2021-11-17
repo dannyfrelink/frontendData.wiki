@@ -6,6 +6,6 @@
 
 ### 🔍 Onderzoek:
 
-*[SVG](https://github.com/dannyfrelink/frontendData/wiki/SVG)
-*[Idee%C3%ABnlijst](https://github.com/dannyfrelink/frontendData/wiki/Idee%C3%ABnlijst)
-*[Bronnen](https://github.com/dannyfrelink/frontendData/wiki/Bronnen)
+* [SVG](https://github.com/dannyfrelink/frontendData/wiki/SVG)
+* [Ideeënlijst](https://github.com/dannyfrelink/frontendData/wiki/Ideeënlijst)
+* [Bronnen](https://github.com/dannyfrelink/frontendData/wiki/Bronnen)
