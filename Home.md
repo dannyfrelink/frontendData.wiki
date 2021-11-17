@@ -1,1 +1,1 @@
-Welcome to the frontendData wiki!
+Welkom op mijn wiki voor de repository Frontend-Data. Hierin documenteer ik mijn onderzoek over bepaalde begrippen en houd ik een logboek bij over mijn werk van iedere dag. Gebruik de sidebar voor navigatie hiervan.
