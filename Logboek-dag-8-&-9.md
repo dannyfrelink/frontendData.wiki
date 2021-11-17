@@ -20,7 +20,7 @@ g_yAxis
     .style('opacity', 1);
 ```
 
-Verder richt ik mij op de styling van mijn visualisatie. Hiervoor geef ik een subtiele achtergrondkleur en vervolgens geef ik de bars een kleur in dezelfde tint, maar dan donkerder. Hiervoor houd ik de _opacity_ van de bars iets onder 1, zodat bij hover van de bars de _opacity_ terug gezet kan worden naar 1. Ook zorg ik dat de uitlijning van al mijn tekst elementen gelijk loopt met mijn visualisatie om het wat netter te laten staan. Tot slot pas ik het font nog aan, aangezien het nu een _serif_ font is en ik persoonlijk de _sans-serif_ fonts wat mooier vind. In de afbeelding hieronder is het eindresultaat hiervan te zien.
+Hierna richt ik mij op de styling van mijn visualisatie. Hiervoor geef ik een subtiele achtergrondkleur en vervolgens geef ik de bars een kleur in dezelfde tint, maar dan donkerder. Hiervoor houd ik de _opacity_ van de bars iets onder 1, zodat bij hover van de bars de _opacity_ terug gezet kan worden naar 1. Verder stijl ik ook de tooltip nog wat bij en zorg ik dat de uitlijning van al mijn tekst elementen gelijk loopt met mijn visualisatie om het wat netter te laten staan. Tot slot pas ik het font nog aan, aangezien het nu een _serif_ font is en ik persoonlijk de _sans-serif_ fonts wat mooier vind. In de afbeelding hieronder is het eindresultaat hiervan te zien.
 
 ![Eindproduct](https://github.com/dannyfrelink/frontendData/blob/main/images/eindproduct.png)
 
